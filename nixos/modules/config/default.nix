@@ -1,17 +1,5 @@
-{pkgs}:
+{ pkgs, ... }:
 {
-	imports = [
-		./niri
-		./nvim
-
-		./fastfetch.nix
-		./obs.nix
-		./zsh.nix
-		./git.nix
-		./kitty.nix
-		./tmux.nix
-	];
-
 	programs.zsh = {
 		enable = true;
 		enableCompletion = true;
@@ -58,13 +46,13 @@
 		"d /home/kax/.local/share/noctalia/plugins/wvkbd-toggle 0755 kax users -"
 		"d /home/kax/.local/share/noctalia/plugins/orientation-lock 0755 kax users -"
 
-		"L+ /home/kax/.config/noctalia/config.toml - - - - ${./noctalia.toml}"
-		"L+ /home/kax/.config/niri/config.kdl - - - - ${./niri.kdl}"
+		"L+ /home/kax/.config/noctalia/config.toml - - - - ${./niri/noctalia.toml}"
+		"L+ /home/kax/.config/niri/config.kdl - - - - ${./niri/niri.kdl}"
 
-		"L+ /home/kax/.local/share/noctalia/plugins/wvkbd-toggle/plugin.toml - - - - ${./wvkbd-toggle.toml}"
-		"L+ /home/kax/.local/share/noctalia/plugins/wvkbd-toggle/shortcut.luau - - - - ${./wvkbd-toggle.luau}"
-		"L+ /home/kax/.local/share/noctalia/plugins/orientation-lock/plugin.toml - - - - ${./orientation-lock.toml}"
-		"L+ /home/kax/.local/share/noctalia/plugins/orientation-lock/shortcut.luau - - - - ${./orientation-lock.luau}"
+		"L+ /home/kax/.local/share/noctalia/plugins/wvkbd-toggle/plugin.toml - - - - ${./niri/wvkbd-toggle.toml}"
+		"L+ /home/kax/.local/share/noctalia/plugins/wvkbd-toggle/shortcut.luau - - - - ${./niri/wvkbd-toggle.luau}"
+		"L+ /home/kax/.local/share/noctalia/plugins/orientation-lock/plugin.toml - - - - ${./niri/orientation-lock.toml}"
+		"L+ /home/kax/.local/share/noctalia/plugins/orientation-lock/shortcut.luau - - - - ${./niri/orientation-lock.luau}"
 		];
 
 }
