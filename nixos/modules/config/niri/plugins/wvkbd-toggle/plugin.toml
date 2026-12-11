@@ -1,0 +1,12 @@
+id = "kax/wvkbd-toggle"
+name = "wvkbd Toggle"
+version = "1.0.0"
+plugin_api = 24
+author = "kax"
+description = "Toggle the wvkbd on-screen keyboard."
+icon = "keyboard"
+dependencies = ["wvkbd"]
+
+[[shortcut]]
+id = "toggle"
+entry = "shortcut.luau"

@@ -1,0 +1,12 @@
+
+id = "local/orientation-lock"
+name = "Orientation Lock"
+author = "Local"
+version = "1.0.0"
+description = "Toggle automatic screen rotation using iio-niri"
+license = "MIT"
+plugin_api = 24
+
+[[shortcut]]
+id = "toggle"
+entry = "shortcut.luau"
