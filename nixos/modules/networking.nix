@@ -3,6 +3,8 @@
 	networking = {
 		hostName = "est";
 		networkmanager.enable = true;
+		networkmanager.dns = "systemd-resolved";
+
 		firewall = {
 			allowedTCPPortRanges = [
 			{
@@ -33,4 +35,6 @@
 			"1.0.0.1"
 		];
 	};
+
+
 }

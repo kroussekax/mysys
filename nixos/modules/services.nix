@@ -99,5 +99,7 @@
 			games.enable = false;
 		};
 
+		resolved.enable = true;
+
 	};
 }
