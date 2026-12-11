@@ -1,0 +1,9 @@
+[user]
+    name = kroussekax
+    email = jcskax@gmail.com
+
+[init]
+    defaultBranch = main
+
+[credential]
+    helper = store

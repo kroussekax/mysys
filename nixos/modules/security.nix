@@ -1,4 +1,4 @@
-{ ... }:
+{ pkgs, ... }:
 {
 	security = {
 		pam = {
@@ -22,5 +22,15 @@
 					}
 					});
 		'';
+	};
+
+	systemd.user.services.polkit-gnome-authentication-agent-1 = {
+		description = "Polkit GNOME Authentication Agent";
+		after = [ "graphical-session.target" ];
+		wantedBy = [ "graphical-session.target" ];
+		serviceConfig = {
+			ExecStart = "${pkgs.polkit_gnome}/libexec/polkit-gnome-authentication-agent-1";
+			Restart = "on-failure";
+		};
 	};
 }

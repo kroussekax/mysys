@@ -1,4 +1,4 @@
-{ pkgs, ...}:
+{ pkgs, inputs, ...}:
 {
 	imports = [
 		./config
@@ -145,5 +145,12 @@
 		gnucash
 		godot
 		blender
+
+		fastfetch
+		obs-studio
+		gamescope
+		gamemode
+
+		inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
 	];
 }
