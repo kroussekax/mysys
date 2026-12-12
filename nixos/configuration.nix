@@ -45,19 +45,19 @@
 			mesa
 			libva
 			ocl-icd
-			xorg.libX11
-			xorg.libXcursor
-			xorg.libXi
-			xorg.libXrandr
-			xorg.libXfixes
-			xorg.libXrender
-			xorg.libXext
-			xorg.libxcb
-			xorg.libXinerama
-			xorg.libXcomposite
-			xorg.libXdamage
-			xorg.libXau
-			xorg.libXdmcp
+			libX11
+			libXcursor
+			libXi
+			libXrandr
+			libXfixes
+			libXrender
+			libXext
+			libxcb
+			libXinerama
+			libXcomposite
+			libXdamage
+			libXau
+			libXdmcp
 			wayland
 			libxkbcommon
 			libdecor
@@ -107,14 +107,4 @@
 	system.stateVersion = "25.11";
 
 	virtualisation.docker.enable = true;
-
-	programs.gamemode = {
-		enable = true;
-		settings = {
-			general = {
-				renice = -20;
-			};
-		};
-	};
-
 }

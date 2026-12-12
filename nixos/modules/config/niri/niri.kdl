@@ -52,34 +52,34 @@ output "eDP-1" {
 }
 
 workspace "1" {
-	open-on-output "HDMI-A-1" 
+	open-on-output "HDMI-A-1"
 }
 workspace "2" {
-	open-on-output "HDMI-A-1" 
+	open-on-output "HDMI-A-1"
 }
 workspace "3" {
-	open-on-output "HDMI-A-1" 
+	open-on-output "HDMI-A-1"
 }
 workspace "4" {
-	open-on-output "eDP-1" 
+	open-on-output "eDP-1"
 }
 workspace "5" {
-	open-on-output "eDP-1" 
+	open-on-output "eDP-1"
 }
 workspace "6" {
-	open-on-output "HDMI-A-1" 
+	open-on-output "HDMI-A-1"
 }
 workspace "7" {
-	open-on-output "HDMI-A-1" 
+	open-on-output "HDMI-A-1"
 }
 workspace "8" {
-	open-on-output "HDMI-A-1" 
+	open-on-output "HDMI-A-1"
 }
 workspace "9" {
-	open-on-output "HDMI-A-1" 
+	open-on-output "HDMI-A-1"
 }
 workspace "10" {
-	open-on-output "HDMI-A-1" 
+	open-on-output "HDMI-A-1"
 }
 
 hotkey-overlay {
@@ -90,7 +90,7 @@ input {
 	focus-follows-mouse max-scroll-amount="0%"
     keyboard {
         xkb {
-			layout "us" 
+			layout "us"
 		}
         repeat-delay 250
         repeat-rate 35
@@ -141,7 +141,7 @@ window-rule {
 	background-effect {
 		blur true
 	}
-	
+
 	popups {
 		geometry-corner-radius 7
 	}
@@ -149,7 +149,7 @@ window-rule {
 
 window-rule {
 	match app-id="kitty"  at-startup=true
-	open-on-workspace "2" 
+	open-on-workspace "2"
 }
 
 window-rule {
@@ -159,63 +159,63 @@ window-rule {
 
 window-rule {
 	match app-id="spotify"
-	open-on-workspace "4" 
+	open-on-workspace "4"
 	open-maximized true
 }
 
 window-rule {
 	match app-id="org.prismlauncher.PrismLauncher"
-	open-on-workspace "3" 
+	open-on-workspace "3"
 	open-maximized true
 }
 
 window-rule {
-	match app-id="zen-beta" 
-	open-on-workspace "1" 
+	match app-id="zen-beta"
+	open-on-workspace "1"
 	open-maximized true
 }
 
 window-rule {
-	match app-id="helium" 
+	match app-id="helium"
 	open-maximized true
 }
 window-rule {
-	match app-id="suyu" 
+	match app-id="suyu"
+	open-fullscreen true
+}
+window-rule {
+	match app-id="obsidian"
+	open-on-workspace "2"
 	open-maximized true
 }
 window-rule {
-	match app-id="obsidian" 
-	open-on-workspace "2" 
-	open-maximized true
-}
-window-rule {
-	match app-id="heroic" 
-	open-on-workspace "3" 
+	match app-id="heroic"
+	open-on-workspace "3"
 	open-maximized true
 }
 window-rule {
 	match app-id="steam"   at-startup=true
-	open-on-workspace "3"  
+	open-on-workspace "3"
 	open-maximized true
 }
 window-rule {
-	match app-id="Ryujinx" 
-	open-on-workspace "3" 
+	match app-id="Ryujinx"
+	open-on-workspace "3"
 	open-maximized true
 }
 window-rule {
-	match app-id="org.azahar_emu.Azahar" 
-	open-on-workspace "3" 
+	match app-id="org.azahar_emu.Azahar"
+	open-on-workspace "3"
 	open-maximized true
 }
 window-rule {
-	match app-id="vesktop" 
-	open-on-workspace "4" 
+	match app-id="vesktop"
+	open-on-workspace "4"
 	open-maximized true
 }
 window-rule {
 	match app-id="org.telegram.desktop"
-	open-on-workspace "4" 
+	open-on-workspace "4"
 	open-maximized true
 }
 

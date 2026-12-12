@@ -10,7 +10,6 @@
 	};
 
 	environment.systemPackages = with pkgs; [
-		home-manager
 		efibootmgr
 
 		bibata-cursors
@@ -28,6 +27,7 @@
 		kdePackages.qt5compat
 		nerd-fonts.jetbrains-mono
 
+		spotify
 		# imported from hm config
 
 		# Communication
@@ -65,7 +65,7 @@
 		vial
 		mpv
 		(gimp-with-plugins.override {
-		 plugins = with gimpPlugins; [ 
+		 plugins = with gimpPlugins; [
 		 resynthesizer
 		 ];})
 		pavucontrol
@@ -150,6 +150,8 @@
 		obs-studio
 		gamescope
 		gamemode
+
+		audacity
 
 		inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
 	];
